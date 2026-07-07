@@ -1,0 +1,11 @@
+# Compiled/build artifacts (in case you rebuild later)
+*.o
+*.elf
+m5out/
+
+# macOS system files
+.DS_Store
+
+# Editor/IDE files
+.vscode/
+*.swp
